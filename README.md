@@ -99,6 +99,7 @@ The summary section notes patterns such as:
 ## How to Run
 
 Open the R Markdown file in RStudio or Posit and knit it to HTML.
+
 Or open the completed report directly:
 
 - Project2.html
